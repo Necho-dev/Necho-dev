@@ -9,8 +9,7 @@ Software Engineer (C/C++ / Python)
 ![Leetcode](https://img.shields.io/badge/-LeetCode-8952ff?style=flat-square&logo=leetcode&logoColor=white)
 ![Juejin](https://img.shields.io/badge/-稀土掘金-1e80ff?style=flat-square&logo=Hotjar&logoColor=white)
 
-### 👨‍💻 About me
-关于我
+### 👨‍💻 About me / 关于我
 
 ▸ 🏢 Working in Hangzhou, Zhejiang (graduated in 2024).  
 目前在浙江杭州工作（2024 年毕业）。  
@@ -22,8 +21,7 @@ Software Engineer (C/C++ / Python)
 正在学习 LLM、Agent 工具链和 MCP。  
 
 
-### 🧩 Works
-作品
+### 🧩 Works / 作品
 
 <table>
   <tr>
@@ -105,8 +103,7 @@ Software Engineer (C/C++ / Python)
   </tr>
 </table>
 
-### 🔭 Tech stack
-技术栈
+### 🔭 Tech stack / 技术栈
 
 ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=CLion&logoColor=ffffff)
 ![Python](https://img.shields.io/badge/-Python-3776ab?style=flat-square&logo=python&logoColor=ffffff)
