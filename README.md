@@ -55,11 +55,11 @@ Software Engineer (C/C++ / Python)
       <img alt="Forks" src="https://img.shields.io/github/forks/Necho-dev/skills-hub?style=flat-square">
     </td>
     <td valign="top" width="50%">
-      <h4><a href="https://github.com/Necho-dev/fastscheduler">fastscheduler</a></h4>
+      <h4><a href="https://github.com/Necho-dev/fastscheduler">FastScheduler</a></h4>
       Decorator-first Python scheduler — cron, persistence, and a FastAPI dashboard. Derivative of <a href="https://github.com/MichielMe/fastscheduler">MichielMe/fastscheduler</a>.<br>
       <img alt="Python" src="https://img.shields.io/badge/-Python-3776ab?style=flat-square&logo=python&logoColor=ffffff">
       <img alt="FastAPI" src="https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=ffffff">
-      <img alt="Derivative" src="https://img.shields.io/badge/-二次开发-6B7280?style=flat-square">
+      <img alt="Derivative" src="https://img.shields.io/badge/-Derivative-6B7280?style=flat-square">
       <br>
       <img alt="Updated" src="https://img.shields.io/github/last-commit/Necho-dev/fastscheduler?style=flat-square&label=Updated">
       <img alt="Stars" src="https://img.shields.io/github/stars/Necho-dev/fastscheduler?style=flat-square">
