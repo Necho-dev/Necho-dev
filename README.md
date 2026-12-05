@@ -9,26 +9,20 @@ Software Engineer (C/C++ / Python)
 ![Leetcode](https://img.shields.io/badge/-LeetCode-8952ff?style=flat-square&logo=leetcode&logoColor=white)
 ![Juejin](https://img.shields.io/badge/-稀土掘金-1e80ff?style=flat-square&logo=Hotjar&logoColor=white)
 
-### 👨‍💻 About me / 关于我
+### 👨‍💻 About me
 
-▸ 🏢 Working in Hangzhou, Zhejiang (graduated in 2024).  
-目前在浙江杭州工作（2024 年毕业）。  
-
+▸ 🏢 Maybe Full-Stack Builder.  
 ▸ 🔭 Building an Enterprise RPA Framework: Everything is a Component!  
-正在开发企业级 RPA 框架：一切皆为组件！
-
-▸ 🌱 Learning LLM / Agent tooling / MCP.  
-正在学习 LLM、Agent 工具链和 MCP。  
+▸ 🌱 Learning LLM / Agent tooling / MCP.   
 
 
-### 🧩 Works / 作品
+### 🧩 Works
 
 <table>
   <tr>
     <td valign="top" width="50%">
-      <h4><a href="https://github.com/Necho-dev/openwrt-cli">openwrt-cli</a></h4>
+      <h4><a href="https://github.com/Necho-dev/openwrt-cli">OpenWRT CLI</a></h4>
       OpenWrt CLI & TUI for AI agents — tables, wizard, TUI, and MCP from one service layer.<br>
-      同一套服务驱动表格、向导、全屏 TUI 和 MCP。<br><br>
       <img alt="Python" src="https://img.shields.io/badge/-Python-3776ab?style=flat-square&logo=python&logoColor=ffffff">
       <img alt="MCP" src="https://img.shields.io/badge/-MCP-6B7280?style=flat-square">
       <br>
@@ -37,9 +31,20 @@ Software Engineer (C/C++ / Python)
       <img alt="Forks" src="https://img.shields.io/github/forks/Necho-dev/openwrt-cli?style=flat-square">
     </td>
     <td valign="top" width="50%">
-      <h4><a href="https://github.com/Necho-dev/skills-hub">skills-hub</a></h4>
+      <h4><a href="https://github.com/Necho-dev/govmc-cli">GoVMC CLI</a></h4>
+      VMWare ESXi Control CLI&TUI&WebUI for AI Agent.<br>
+      <img alt="C++" src="https://img.shields.io/badge/-Go-00599C?style=flat-square&logo=cplusplus&logoColor=ffffff">
+      <img alt="MCP" src="https://img.shields.io/badge/-MCP-6B7280?style=flat-square">
+      <br>
+      <img alt="Updated" src="https://img.shields.io/github/last-commit/Necho-dev/govmc-cli?style=flat-square&label=Updated">
+      <img alt="Stars" src="https://img.shields.io/github/stars/Necho-dev/govmc-cli?style=flat-square">
+      <img alt="Forks" src="https://img.shields.io/github/forks/Necho-dev/govmc-cli?style=flat-square">
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <h4><a href="https://github.com/Necho-dev/skills-hub">Skills Hub</a></h4>
       Desktop app to manage and distribute Agent Skills across AI editors.<br>
-      跨平台桌面应用，统一管理并一键分发各编辑器里的 Agent Skills。<br><br>
       <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=ffffff">
       <img alt="React" src="https://img.shields.io/badge/-React-087EA4?style=flat-square&logo=react&logoColor=ffffff">
       <img alt="Rust" src="https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=ffffff">
@@ -49,49 +54,9 @@ Software Engineer (C/C++ / Python)
       <img alt="Stars" src="https://img.shields.io/github/stars/Necho-dev/skills-hub?style=flat-square">
       <img alt="Forks" src="https://img.shields.io/github/forks/Necho-dev/skills-hub?style=flat-square">
     </td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%">
-      <h4><a href="https://github.com/Necho-dev/Simple2DClient">Simple2DClient</a></h4>
-      C++ / Qt client that sends insert, move, and paint commands over TCP.<br>
-      通过 TCP 向服务端发送绘图指令的客户端。<br><br>
-      <img alt="C++" src="https://img.shields.io/badge/-C++11-00599C?style=flat-square&logo=cplusplus&logoColor=ffffff">
-      <img alt="Qt" src="https://img.shields.io/badge/-Qt-41CD52?style=flat-square&logo=qt&logoColor=ffffff">
-      <img alt="CMake" src="https://img.shields.io/badge/-CMake-064F8C?style=flat-square&logo=cmake&logoColor=ffffff">
-      <br>
-      <img alt="Updated" src="https://img.shields.io/github/last-commit/Necho-dev/Simple2DClient?style=flat-square&label=Updated">
-      <img alt="Stars" src="https://img.shields.io/github/stars/Necho-dev/Simple2DClient?style=flat-square">
-      <img alt="Forks" src="https://img.shields.io/github/forks/Necho-dev/Simple2DClient?style=flat-square">
-    </td>
-    <td valign="top" width="50%">
-      <h4><a href="https://github.com/Necho-dev/Simple2DServer">Simple2DServer</a></h4>
-      C++ / Qt server that draws 2D shapes from client commands.<br>
-      监听指令并在 Qt 窗口中绘制 2D 图形的服务端。<br><br>
-      <img alt="C++" src="https://img.shields.io/badge/-C++11-00599C?style=flat-square&logo=cplusplus&logoColor=ffffff">
-      <img alt="Qt" src="https://img.shields.io/badge/-Qt-41CD52?style=flat-square&logo=qt&logoColor=ffffff">
-      <img alt="CMake" src="https://img.shields.io/badge/-CMake-064F8C?style=flat-square&logo=cmake&logoColor=ffffff">
-      <br>
-      <img alt="Updated" src="https://img.shields.io/github/last-commit/Necho-dev/Simple2DServer?style=flat-square&label=Updated">
-      <img alt="Stars" src="https://img.shields.io/github/stars/Necho-dev/Simple2DServer?style=flat-square">
-      <img alt="Forks" src="https://img.shields.io/github/forks/Necho-dev/Simple2DServer?style=flat-square">
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%">
-      <h4><a href="https://github.com/Necho-dev/ConsoleMenu">ConsoleMenu</a></h4>
-      C++11 Windows console module for keyboard and mouse interaction.<br>
-      基于 C++11 的 Windows 控制台键鼠标交互模块。<br><br>
-      <img alt="C++" src="https://img.shields.io/badge/-C++11-00599C?style=flat-square&logo=cplusplus&logoColor=ffffff">
-      <img alt="Windows" src="https://img.shields.io/badge/-Windows-0078D6?style=flat-square&logo=windows&logoColor=ffffff">
-      <br>
-      <img alt="Updated" src="https://img.shields.io/github/last-commit/Necho-dev/ConsoleMenu?style=flat-square&label=Updated">
-      <img alt="Stars" src="https://img.shields.io/github/stars/Necho-dev/ConsoleMenu?style=flat-square">
-      <img alt="Forks" src="https://img.shields.io/github/forks/Necho-dev/ConsoleMenu?style=flat-square">
-    </td>
     <td valign="top" width="50%">
       <h4><a href="https://github.com/Necho-dev/fastscheduler">fastscheduler</a></h4>
       Decorator-first Python scheduler — cron, persistence, and a FastAPI dashboard. Derivative of <a href="https://github.com/MichielMe/fastscheduler">MichielMe/fastscheduler</a>.<br>
-      装饰器优先的 Python 任务调度器。二次开发自 <a href="https://github.com/MichielMe/fastscheduler">MichielMe/fastscheduler</a>。<br><br>
       <img alt="Python" src="https://img.shields.io/badge/-Python-3776ab?style=flat-square&logo=python&logoColor=ffffff">
       <img alt="FastAPI" src="https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=ffffff">
       <img alt="Derivative" src="https://img.shields.io/badge/-二次开发-6B7280?style=flat-square">
@@ -103,7 +68,7 @@ Software Engineer (C/C++ / Python)
   </tr>
 </table>
 
-### 🔭 Tech stack / 技术栈
+### 🔭 Tech stack
 
 ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=CLion&logoColor=ffffff)
 ![Python](https://img.shields.io/badge/-Python-3776ab?style=flat-square&logo=python&logoColor=ffffff)
